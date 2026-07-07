@@ -939,8 +939,37 @@ button {
   margin: 12px 0 20px;
 }
 
-.filo-desc strong {
+/* Strong highlights only on white-background cards */
+.filo-card-1 .filo-desc strong,
+.filo-card-2 .filo-desc strong,
+.filo-card-3 .filo-desc strong {
   color: var(--color-accent);
+}
+
+/* Card 4: all text must be white and readable */
+.filo-card-4 .filo-number {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.filo-card-4 .filo-title {
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.filo-card-4 .filo-desc {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.filo-card-4 .filo-desc strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Generic utility: white text */
+.text-white {
+  color: #ffffff !important;
 }
 
 /* Responsive details for Philosophy Grid */
